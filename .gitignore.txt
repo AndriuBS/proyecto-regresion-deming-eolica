@@ -1,0 +1,20 @@
+# Archivos y carpetas de Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Entornos virtuales (por si algún día creas uno)
+venv/
+.venv/
+
+# Archivos generados por tu programa
+Entradas_Corruptas
+Observaciones atipicas
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+*.log
